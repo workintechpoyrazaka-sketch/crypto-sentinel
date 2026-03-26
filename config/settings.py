@@ -30,3 +30,6 @@ BINANCE_CONFIG = {
 }
 
 HISTORICAL_START = "2024-03-24"
+
+POSITION_SIZE_PCT = 0.20  # fraction of portfolio per trade
+SLIPPAGE_BPS = 0          # basis points of slippage (0 = ideal fill)

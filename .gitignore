@@ -29,3 +29,6 @@ Thumbs.db
 # Models
 *.pkl
 *.joblib
+
+# Backtest results
+results/
